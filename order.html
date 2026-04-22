@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commander - Vente USDT Maroc</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="bg-glow"></div>
+    <div class="bg-glow right"></div>
+
+    <nav>
+        <a href="index.html" class="logo">
+            <i class="fa-brands fa-ethereum"></i> USDT<span>Maroc</span>
+        </a>
+        <div class="nav-links">
+            <a href="index.html">Accueil</a>
+            <a href="about.html">À propos</a>
+            <a href="order.html" class="btn active">Commander</a>
+        </div>
+        <div class="mobile-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <main>
+        <section class="order-container">
+            <div class="glass-card">
+                <h1 class="section-title" style="margin-bottom: 2rem;">Passer votre <span>Commande</span></h1>
+
+                <form id="orderForm" class="order-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">Prénom *</label>
+                            <input type="text" id="firstName" class="form-control" required placeholder="Votre prénom">
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Nom *</label>
+                            <input type="text" id="lastName" class="form-control" required placeholder="Votre nom">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" class="form-control" required placeholder="votre@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="quantity">Quantité (USDT) *</label>
+                            <input type="number" id="quantity" class="form-control" required min="100"
+                                placeholder="Ex: 500">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="address">Adresse Blockchain (Wallet) *</label>
+                        <input type="text" id="address" class="form-control" required
+                            placeholder="Collez votre adresse ici...">
+                        <div id="networkIndicator" class="network-indicator">
+                            <i id="networkIcon" class="fas fa-link"></i> <span id="networkText">Réseau</span>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message Supplémentaire (Optionnel)</label>
+                        <textarea id="message" class="form-control"
+                            placeholder="Toute instruction spéciale concernant votre commande..."></textarea>
+                    </div>
+
+                    <button type="submit" id="submitBtn" class="btn btn-submit">
+                        <div class="loading-spinner"></div>
+                        <span id="btnText">DONE</span>
+                    </button>
+                    <div id="statusMessage"
+                        style="text-align: center; color: var(--neon-green); margin-top: 1rem; opacity: 0; transition: opacity 0.3s; font-weight: 500;">
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer style="margin-top: 2rem;">
+        <p>&copy; 2026 USDT Maroc. Tous droits réservés.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
